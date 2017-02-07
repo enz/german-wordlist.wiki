@@ -1,0 +1,7 @@
+Some useful links:
+
+* [ORZ Offizielle Regeln zur Zulässigkeit von Wörtern](http://scrabble-info.de/orz-offizielle-regeln-zur-zulaessigkeit-von-woertern/)
+* [Duden Online](http://www.duden.de/)
+* [German Wiktionary](https://de.wiktionary.org)
+* [German Wipedia](https://de.wikipedia.org)
+

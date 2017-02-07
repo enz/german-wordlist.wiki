@@ -1,5 +1,6 @@
 Some useful links:
 
+* [GitHub/Tanglet](https://github.com/gottcode/tanglet)
 * Scrabble Deutschland e.V.: [Offizielle Regeln zur Zulässigkeit von Wörtern](http://scrabble-info.de/orz-offizielle-regeln-zur-zulaessigkeit-von-woertern/)
 * Scrabble Deutschland e.V.:  [Turnier-Checker](http://scrabble-info.de/wortlisten/turnier-checker/)
 * [Duden Online](http://www.duden.de/)
